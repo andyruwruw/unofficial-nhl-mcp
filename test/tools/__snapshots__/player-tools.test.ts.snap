@@ -1,0 +1,22 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`get_player_game_log > returns the most recent games first 1`] = `
+{
+  "assists": 0,
+  "date": "2026-02-09",
+  "gameId": 2025020063,
+  "gameWinningGoals": 0,
+  "goals": 1,
+  "home": true,
+  "opponent": "NJD",
+  "pim": 0,
+  "plusMinus": -2,
+  "points": 1,
+  "powerPlayGoals": 0,
+  "powerPlayPoints": 1,
+  "shifts": 28,
+  "shots": 5,
+  "team": "EDM",
+  "toi": "16:17",
+}
+`;

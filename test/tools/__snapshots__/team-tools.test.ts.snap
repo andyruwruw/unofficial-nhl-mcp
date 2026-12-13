@@ -1,0 +1,21 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`get_team_stats > sorts skaters by points 1`] = `
+{
+  "assists": 52,
+  "avgToi": "21:32",
+  "gameWinningGoals": 8,
+  "gamesPlayed": 82,
+  "goals": 44,
+  "name": "Theo Tolland",
+  "pim": 28,
+  "playerId": 8900818,
+  "plusMinus": -20,
+  "points": 96,
+  "position": "D",
+  "powerPlayGoals": 7,
+  "shootingPct": 0.222,
+  "shorthandedGoals": 0,
+  "shots": 198,
+}
+`;

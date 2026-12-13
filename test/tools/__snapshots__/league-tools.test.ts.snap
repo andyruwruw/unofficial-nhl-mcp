@@ -1,0 +1,48 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`get_playoff_bracket > returns every series with status, and one series' games 1`] = `
+{
+  "bottomSeed": {
+    "abbrev": "FLA",
+    "name": "Florida Panthers",
+    "seed": "WC1",
+    "wins": 3,
+  },
+  "letter": "A",
+  "round": 1,
+  "status": "BUF wins 4-3",
+  "title": "1st Round",
+  "topSeed": {
+    "abbrev": "BUF",
+    "name": "Buffalo Sabres",
+    "seed": "D1",
+    "wins": 4,
+  },
+  "winner": "BUF",
+}
+`;
+
+exports[`get_standings > groups by division by default 1`] = `
+{
+  "abbrev": "FLA",
+  "conference": "Eastern",
+  "division": "Atlantic",
+  "gamesPlayed": 31,
+  "goalDifferential": 16,
+  "goalsAgainst": 86,
+  "goalsFor": 102,
+  "home": "2-1-0",
+  "lastTen": "7-2-1",
+  "losses": 7,
+  "name": "Florida Panthers",
+  "otLosses": 2,
+  "pointPct": 0.742,
+  "points": 46,
+  "rank": 1,
+  "regulationPlusOtWins": 22,
+  "regulationWins": 18,
+  "road": "20-6-2",
+  "streak": "L1",
+  "wins": 22,
+}
+`;

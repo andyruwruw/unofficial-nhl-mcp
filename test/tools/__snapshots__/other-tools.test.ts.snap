@@ -1,0 +1,86 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`get_draft > lists first-round picks 1`] = `
+[
+  {
+    "amateurClub": "Northfield Storm",
+    "amateurLeague": "OHL",
+    "country": "SWE",
+    "name": "Jasper Gillam",
+    "overall": 1,
+    "pickInRound": 1,
+    "position": "L",
+    "round": 1,
+    "team": "EDM",
+  },
+  {
+    "amateurClub": "Lakeside Hawks",
+    "amateurLeague": "SHL",
+    "country": "CZE",
+    "name": "Jasper Arbour",
+    "overall": 2,
+    "pickInRound": 2,
+    "position": "R",
+    "round": 1,
+    "team": "UTA",
+  },
+  {
+    "amateurClub": "Lakeside Hawks",
+    "amateurLeague": "SHL",
+    "country": "CZE",
+    "name": "Milo Eastman",
+    "overall": 3,
+    "pickInRound": 3,
+    "position": "C",
+    "round": 1,
+    "team": "NYR",
+  },
+]
+`;
+
+exports[`get_stat_leaders > ranks skaters by points 1`] = `
+[
+  {
+    "context": {
+      "assists": 51,
+      "gamesPlayed": 82,
+      "goals": 48,
+      "points": 99,
+    },
+    "id": 8900905,
+    "name": "Grant Underhill",
+    "position": "L",
+    "rank": 1,
+    "team": "CAR",
+    "value": 99,
+  },
+  {
+    "context": {
+      "assists": 52,
+      "gamesPlayed": 82,
+      "goals": 47,
+      "points": 99,
+    },
+    "id": 8900912,
+    "name": "Derek Radley",
+    "position": "R",
+    "rank": 2,
+    "team": "CAR",
+    "value": 99,
+  },
+  {
+    "context": {
+      "assists": 51,
+      "gamesPlayed": 82,
+      "goals": 46,
+      "points": 97,
+    },
+    "id": 8900518,
+    "name": "Ben Oakes",
+    "position": "D",
+    "rank": 3,
+    "team": "MTL",
+    "value": 97,
+  },
+]
+`;

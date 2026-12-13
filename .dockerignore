@@ -1,0 +1,10 @@
+node_modules
+dist
+coverage
+test
+scripts
+.git
+.github
+.env
+*.md
+!README.md
